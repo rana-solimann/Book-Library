@@ -26,3 +26,11 @@ input {
 a {
     color: blue;
 }
+.footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
