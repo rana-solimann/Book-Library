@@ -2,18 +2,21 @@
 <html>
 <head>
     <title>Book Details</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 
     <h1>Book Details</h1>
-    <img class="book-cover" src="images/atomicHabits.png" alt="Atomic Habits book cover">
-    <h2>Atomic Habits</h2>
+    <main class="book-details" aria-live="polite">
+        <img class="book-cover" id="bookCover" alt="" hidden>
+        <h2 id="bookTitle">Loading book...</h2>
+        <p id="bookAuthor"></p>
+        <p id="bookDescription"></p>
+        <p id="bookError" role="alert" hidden></p>
+    </main>
 
-    <p>Author: James Clear</p>
-    <p>A book about building good habits and breaking bad ones.</p>
+    <a href="/">Back to Library</a>
 
-    <a href="index.html">Back to Library</a>
-
+    <script src="/assets/book.js"></script>
 </body>
 </html>
