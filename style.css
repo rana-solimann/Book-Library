@@ -17,6 +17,20 @@ h1 {
     border-radius: 10px;
 }
 
+.book img {
+    width: 180px;
+    height: 270px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.book-cover {
+    width: 180px;
+    height: 270px;
+    object-fit: contain;
+}
+
 input {
     padding: 10px;
     width: 250px;
