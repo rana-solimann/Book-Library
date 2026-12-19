@@ -1,41 +1,56 @@
 
 # Book Library
 
-A simple Book Library website developed as a team project for the Open Source course.
+A small book library website built with HTML, CSS, JavaScript, and Flask.
+Browse the collection, search by title, and open a book to see its details.
 
 ## Features
 
-- Display a collection of books.
-- Search for books by title.
-- Clear the search input.
-- View book details.
-- Navigate between pages.
+- Browse covers and authors for the book collection.
+- Search by book title and clear the search.
+- Open a book's details, loaded from the Flask API.
+- Responsive styling for desktop and mobile screens.
 
-## Technologies Used
+## Requirements
 
-- HTML
-- CSS
-- JavaScript
-- Python & Flask
-- Git & GitHub
+- Python 3.8 or newer
 
 ## Project Structure
 
 - `backend/app.py` - Flask application and book-details API.
+- `backend/__init__.py` - Backend package marker.
 - `index.html` - Home page.
 - `book.html` - Book details page.
 - `style.css` - Website styling.
 - `script.js` - Search and clear functionality.
 - `book.js` - Loads the selected book's details.
+- `images/` - Book cover images.
+- `requirements.txt` - Python dependencies.
 
-## How to Run
+## Run Locally
 
-1. Clone the repository.
-2. Install the Python dependencies with `pip install -r requirements.txt`.
-3. Start the Flask server with `python -m backend.app`.
-4. Open `http://127.0.0.1:5000` in your browser.
+From the project directory, install Flask and start the development server:
 
-## Team Members
+```bash
+python -m pip install -r requirements.txt
+python -m backend.app
+```
+
+Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser. Keep the
+server running while using the pages; opening the HTML files directly will not
+provide the Flask routes or book-details API.
+
+## Routes
+
+| Route | Purpose |
+| --- | --- |
+| `/` | Book library page |
+| `/book?id=<book-id>` | Details page for the selected book |
+| `/api/books/<book-id>` | JSON details for a book |
+
+Available book IDs: `atomic-habits`, `rich-dad-poor-dad`, and `the-alchemist`.
+
+## Team
 
 - Rana Soliman
 - Sami Khaled
@@ -43,6 +58,4 @@ A simple Book Library website developed as a team project for the Open Source co
 - Mina Magdy
 - Bishoy Medhat
 
-## Course
-
-Open Source
+Open Source course project.
